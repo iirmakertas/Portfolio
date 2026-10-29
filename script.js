@@ -396,6 +396,18 @@ function initProjectModal() {
         });
       }
 
+      // Load Live Project URL if available
+      const actionsWrap = document.getElementById('modalActions');
+      const liveBtn = document.getElementById('modalLiveBtn');
+      if (actionsWrap && liveBtn) {
+        if (dataset.liveUrl) {
+          liveBtn.href = dataset.liveUrl;
+          actionsWrap.style.display = 'block';
+        } else {
+          actionsWrap.style.display = 'none';
+        }
+      }
+
       // Load Gallery Images
       mSlider.innerHTML = '';
       currentImages = [];
