@@ -10,9 +10,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Press+Start+2P&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
     rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=12" />
+  <link rel="stylesheet" href="style.css?v=13" />
 </head>
 
 <body>
@@ -72,13 +72,14 @@
       <div class="hero-orb orb-2"></div>
       <div class="hero-orb orb-3"></div>
       <div class="grid-overlay"></div>
+      <div class="hero-watermark" aria-hidden="true">PORTFOLIO</div>
     </div>
     <div class="hero-container">
       <div class="hero-content">
-        <div class="hero-badge" data-tr="👋 Merhaba, ben" data-en="👋 Hello, I'm">👋 Merhaba, ben</div>
+        <div class="hero-badge" data-tr="Merhaba, ben" data-en="Hello, I'm">Merhaba, ben</div>
         <h1 class="hero-name">Irmak <span class="gradient-text">Ertaş</span></h1>
         <div class="hero-typewriter">
-          <span id="typewriter-text"></span><span class="cursor">█</span>
+          <span id="typewriter-text"></span><span class="cursor">|</span>
         </div>
         <p class="hero-desc"
           data-tr="Akdeniz Üniversitesi Yönetim Bilişim Sistemleri 3. sınıf öğrencisiyim. Teknolojiyi, veriyi ve tasarımı bir araya getiren projeler geliştiriyorum."
@@ -155,6 +156,29 @@
             <div class="popout-body-wrap">
               <img src="assets/benimage.png" alt="Irmak Ertaş" class="popout-img" />
             </div>
+          </div>
+          <!-- Floating Glass Pill (Reference Motif) -->
+          <div class="hero-float-pill">
+            <span class="pill-dot"></span>
+            <span data-tr="Web &amp; Mobil Geliştirici" data-en="Web &amp; Mobile Dev">Web &amp; Mobil Geliştirici</span>
+          </div>
+          <!-- Floating Glass Metric Card (Reference Motif) -->
+          <div class="hero-float-card card-metric">
+            <div class="ring-progress">
+              <svg viewBox="0 0 56 56">
+                <defs>
+                  <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#7c5cfc" />
+                    <stop offset="100%" stop-color="#c084fc" />
+                  </linearGradient>
+                </defs>
+                <circle class="ring-track" cx="28" cy="28" r="24" />
+                <circle class="ring-fill" cx="28" cy="28" r="24" />
+              </svg>
+              <span class="ring-progress-val">5+</span>
+            </div>
+            <span class="float-card-title" data-tr="Canlı Proje" data-en="Live Projects">Canlı Proje</span>
+            <span class="float-card-sub" data-tr="Web, Mobil &amp; Oyun" data-en="Web, Mobile &amp; Game">Web, Mobil &amp; Oyun</span>
           </div>
         </div>
       </div>
@@ -455,7 +479,7 @@
 
 
   <!-- ========== EDUCATION ========== -->
-  <section class="section" id="education">
+  <section class="section roadmap-orbits" id="education">
     <div class="container">
       <div class="section-header">
         <span class="section-tag" data-tr="Akademik Geçmişim" data-en="Academic Background">Akademik Geçmişim</span>
