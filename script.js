@@ -23,6 +23,9 @@ document.addEventListener('DOMContentLoaded', () => {
 function initTheme() {
   const toggle = document.getElementById('themeToggle');
   const html = document.documentElement;
+  html.setAttribute('data-theme', 'dark');
+  if (!toggle) return;
+
   const saved = localStorage.getItem('theme') || 'dark';
   html.setAttribute('data-theme', saved);
 
@@ -187,7 +190,7 @@ function typeLoop(lang) {
    ====================== */
 function initScrollReveal() {
   // Add reveal class to sections
-  const targets = document.querySelectorAll('.section-header, .about-grid, .skill-card, .timeline-item, .project-card, .contact-wrapper');
+  const targets = document.querySelectorAll('.section-header, .about-grid, .skill-category-card, .timeline-item, .edu-mini-card, .project-card, .cert-card, .project-summary-card, .contact-wrapper');
   targets.forEach(el => el.classList.add('reveal'));
 
   const observer = new IntersectionObserver((entries) => {

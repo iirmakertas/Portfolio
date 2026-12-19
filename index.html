@@ -10,54 +10,40 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
     rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=13" />
+  <link rel="stylesheet" href="style.css?v=14" />
 </head>
 
 <body>
 
-  <!-- ========== NAVBAR ========== -->
+  <!-- ========== FLOATING PILL NAVBAR ========== -->
   <nav class="navbar" id="navbar">
     <div class="nav-container">
-      <a href="#" class="nav-logo">
-        <span class="logo-dot"></span>
-        <span class="logo-text">irmakertas.com</span>
+      <a href="#home" class="nav-logo">
+        <span class="nav-logo-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <polyline points="16 18 22 12 16 6" />
+            <polyline points="8 6 2 12 8 18" />
+          </svg>
+        </span>
+        <span>Irmak Ertaş</span>
       </a>
       <ul class="nav-links" id="navLinks">
         <li><a href="#about" data-tr="Hakkımda" data-en="About">Hakkımda</a></li>
-        <li><a href="#skills" data-tr="Yetenekler" data-en="Skills">Yetenekler</a></li>
-        <li><a href="#education" data-tr="Eğitim" data-en="Education">Eğitim</a></li>
+        <li><a href="#education" data-tr="Deneyim" data-en="Experience">Deneyim</a></li>
+        <li><a href="#skills" data-tr="Yetkinlikler" data-en="Skills">Yetkinlikler</a></li>
         <li><a href="#projects" data-tr="Projeler" data-en="Projects">Projeler</a></li>
-        <li><a href="#contact" data-tr="İletişim" data-en="Contact">İletişim</a></li>
+        <li><a href="#certificates" data-tr="Sertifikalar" data-en="Certificates">Sertifikalar</a></li>
       </ul>
       <div class="nav-controls">
-        <!-- Language Toggle -->
+        <a href="#contact" class="nav-contact-btn" data-tr="İletişim" data-en="Contact">İletişim</a>
         <button class="lang-toggle" id="langToggle" aria-label="Language toggle" title="Change language">
           <span class="lang-active" id="langLabel">TR</span>
           <span class="lang-divider">/</span>
           <span class="lang-inactive">EN</span>
         </button>
-        <!-- Theme Toggle -->
-        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
-          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="5" />
-            <line x1="12" y1="1" x2="12" y2="3" />
-            <line x1="12" y1="21" x2="12" y2="23" />
-            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
-            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
-            <line x1="1" y1="12" x2="3" y2="12" />
-            <line x1="21" y1="12" x2="23" y2="12" />
-            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
-            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
-          </svg>
-          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
-            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
-          </svg>
-        </button>
-        <!-- Hamburger -->
         <button class="hamburger" id="hamburger" aria-label="Menu">
           <span></span><span></span><span></span>
         </button>
@@ -67,439 +53,389 @@
 
   <!-- ========== HERO ========== -->
   <section class="hero" id="home">
-    <div class="hero-bg">
-      <div class="hero-orb orb-1"></div>
-      <div class="hero-orb orb-2"></div>
-      <div class="hero-orb orb-3"></div>
-      <div class="grid-overlay"></div>
-      <div class="hero-watermark" aria-hidden="true">PORTFOLIO</div>
-    </div>
+    <div class="hero-watermark" aria-hidden="true">DEVELOPER</div>
     <div class="hero-container">
       <div class="hero-content">
-        <div class="hero-badge" data-tr="Merhaba, ben" data-en="Hello, I'm">Merhaba, ben</div>
-        <h1 class="hero-name">Irmak <span class="gradient-text">Ertaş</span></h1>
+        <div class="hero-terminal-pill">
+          <span class="dot"></span>
+          <span>~/irmak-ertas</span>
+          <span class="cursor-bar"></span>
+        </div>
+        <h1 class="hero-name">Irmak <span class="name-accent">Ertaş</span></h1>
         <div class="hero-typewriter">
           <span id="typewriter-text"></span><span class="cursor">|</span>
         </div>
         <p class="hero-desc"
-          data-tr="Akdeniz Üniversitesi Yönetim Bilişim Sistemleri 3. sınıf öğrencisiyim. Teknolojiyi, veriyi ve tasarımı bir araya getiren projeler geliştiriyorum."
-          data-en="I'm a 3rd year Management Information Systems student at Akdeniz University, building projects that blend technology, data, and design.">
+          data-tr="Akdeniz Üniversitesi Yönetim Bilişim Sistemleri 3. sınıf öğrencisiyim. Teknolojiyi, veriyi ve tasarımı bir araya getiren web ve mobil projeler geliştiriyorum."
+          data-en="I'm a 3rd year Management Information Systems student at Akdeniz University, building web and mobile projects that blend technology, data, and design.">
           Akdeniz Üniversitesi Yönetim Bilişim Sistemleri 3. sınıf öğrencisiyim. Teknolojiyi, veriyi ve tasarımı bir
-          araya getiren projeler geliştiriyorum.
+          araya getiren web ve mobil projeler geliştiriyorum.
         </p>
+        <div class="hero-location">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+            <circle cx="12" cy="10" r="3" />
+          </svg>
+          <span>Antalya, Türkiye</span>
+        </div>
         <div class="hero-buttons">
-          <a href="#projects" class="btn btn-primary" data-tr="Projelerimi Gör" data-en="View My Projects">Projelerimi
-            Gör</a>
-          <a href="#contact" class="btn btn-secondary" data-tr="İletişime Geç" data-en="Get In Touch">İletişime Geç</a>
-        </div>
-        <div class="hero-stats">
-          <div class="stat-item">
-            <span class="stat-num">3+</span>
-            <span class="stat-label" data-tr="Yıl Kodlama" data-en="Years Coding">Yıl Kodlama</span>
-          </div>
-          <div class="stat-divider"></div>
-          <div class="stat-item">
-            <span class="stat-num">5+</span>
-            <span class="stat-label" data-tr="Tamamlanan Proje" data-en="Projects Done">Tamamlanan Proje</span>
-          </div>
-          <div class="stat-divider"></div>
-          <div class="stat-item">
-            <span class="stat-num">1</span>
-            <span class="stat-label" data-tr="Play Store Uygulama" data-en="Play Store App">Play Store Uygulama</span>
-          </div>
+          <a href="#projects" class="btn btn-white">
+            <span data-tr="Projeleri İncele" data-en="View Projects">Projeleri İncele</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="7" y1="17" x2="17" y2="7" />
+              <polyline points="7 7 17 7 17 17" />
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/irmakertas/" target="_blank" rel="noopener noreferrer"
+            class="btn btn-glass">
+            <span>LinkedIn</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="7" y1="17" x2="17" y2="7" />
+              <polyline points="7 7 17 7 17 17" />
+            </svg>
+          </a>
+          <a href="https://github.com/iirmakertas" target="_blank" rel="noopener noreferrer" class="btn btn-glass">
+            <span>GitHub</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="7" y1="17" x2="17" y2="7" />
+              <polyline points="7 7 17 7 17 17" />
+            </svg>
+          </a>
         </div>
       </div>
+
       <div class="hero-visual">
-        <div class="avatar-wrapper">
-          <div class="avatar-glow"></div>
-          <div class="avatar-ring ring-1">
-            <span class="orbit-dot dot-1"></span>
-          </div>
-          <div class="avatar-ring ring-2">
-            <span class="orbit-dot dot-2"></span>
-          </div>
-          <div class="avatar-ring ring-3"></div>
-          <div class="avatar-img-container popout-container">
-            <div class="popout-circle"></div>
-            <div class="popout-body-wrap">
-              <img src="assets/benimage.png" alt="Irmak Ertaş" class="popout-img" />
-            </div>
-          </div>
-          <!-- Floating Glass Metric Card (Reference Motif) -->
-          <div class="hero-float-card card-metric">
-            <div class="ring-progress">
-              <svg viewBox="0 0 56 56">
-                <defs>
-                  <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stop-color="#7c5cfc" />
-                    <stop offset="100%" stop-color="#c084fc" />
-                  </linearGradient>
-                </defs>
-                <circle class="ring-track" cx="28" cy="28" r="24" />
-                <circle class="ring-fill" cx="28" cy="28" r="24" />
-              </svg>
-              <span class="ring-progress-val">5+</span>
-            </div>
-            <span class="float-card-title" data-tr="Canlı Proje" data-en="Live Projects">Canlı Proje</span>
-            <span class="float-card-sub" data-tr="Web, Mobil &amp; Oyun" data-en="Web, Mobile &amp; Game">Web, Mobil &amp; Oyun</span>
+        <div class="portrait-outer-frame">
+          <div class="portrait-card">
+            <img src="assets/benimage.png" alt="Irmak Ertaş" class="portrait-img" />
+            <div class="portrait-badge" data-tr="Akdeniz Üni · YBS 3. Sınıf"
+              data-en="Akdeniz Univ · MIS 3rd Year">Akdeniz Üni · YBS 3. Sınıf</div>
           </div>
         </div>
       </div>
-    </div>
-    <div class="scroll-indicator">
-      <div class="scroll-arrow"></div>
     </div>
   </section>
 
-  <!-- ========== ABOUT ========== -->
+  <!-- ========== 01 / ABOUT ========== -->
   <section class="section" id="about">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag" data-tr="Hakkımda" data-en="About Me">Hakkımda</span>
-        <h2 class="section-title" data-tr="Beni Tanıyın" data-en="Get to Know Me">Beni <span
-            class="gradient-text">Tanıyın</span></h2>
+        <div class="section-watermark" aria-hidden="true">ABOUT</div>
+        <span class="section-badge" data-tr="01 / HAKKIMDA" data-en="01 / ABOUT ME">01 / HAKKIMDA</span>
+        <h2 class="section-title" data-tr="Hakkımda" data-en="About Me">Hakkımda</h2>
       </div>
       <div class="about-grid">
         <div class="about-text">
-          <p data-tr="Merhaba! Ben Irmak Ertaş. Akdeniz Üniversitesi Yönetim Bilişim Sistemleri bölümünde 3. sınıf öğrencisiyim. Web geliştirme ve mobil uygulama geliştirme alanlarında kendimi geliştiriyorum."
-            data-en="Hi! I'm Irmak Ertaş. I'm a 3rd year Management Information Systems student at Akdeniz University. I'm developing myself in web development, and mobile app development.">
+          <p data-tr="Merhaba! Ben Irmak Ertaş. Akdeniz Üniversitesi Yönetim Bilişim Sistemleri bölümünde 3. sınıf öğrencisiyim. Web geliştirme, mobil uygulama geliştirme ve ürün tasarımı alanlarında aktif olarak kendimi geliştiriyorum."
+            data-en="Hi! I'm Irmak Ertaş. I'm a 3rd year Management Information Systems student at Akdeniz University, actively developing myself in web development, mobile app development, and product design.">
             Merhaba! Ben Irmak Ertaş. Akdeniz Üniversitesi Yönetim Bilişim Sistemleri bölümünde 3. sınıf öğrencisiyim.
-            Web geliştirme ve mobil uygulama geliştirme alanlarında kendimi geliştiriyorum.
+            Web geliştirme, mobil uygulama geliştirme ve ürün tasarımı alanlarında aktif olarak kendimi geliştiriyorum.
           </p>
-          <p data-tr="Teknolojiyi ve veriyi kullanarak gerçek dünya sorunlarına çözümler üretmeyi seviyorum. Play Store'da yayınlanmış bir uygulamam mevcut ve birden fazla web projesi geliştirdim."
-            data-en="I love using technology and data to solve real-world problems. I have a published app on the Play Store and have developed multiple web projects.">
+          <p data-tr="Teknolojiyi ve veriyi kullanarak gerçek dünya sorunlarına çözümler üretmeyi seviyorum. Play Store'da yayınlanmış bir uygulamam mevcut ve uçtan uca geliştirip yayına aldığım birden fazla web projesi bulunuyor."
+            data-en="I love using technology and data to solve real-world problems. I have a published app on the Play Store and multiple end-to-end web projects deployed live.">
             Teknolojiyi ve veriyi kullanarak gerçek dünya sorunlarına çözümler üretmeyi seviyorum. Play Store'da
-            yayınlanmış bir uygulamam mevcut ve birden fazla web projesi geliştirdim.
+            yayınlanmış bir uygulamam mevcut ve uçtan uca geliştirip yayına aldığım birden fazla web projesi bulunuyor.
           </p>
-          <p data-tr="" data-en="">
-
-          </p>
-          <div class="about-info-cards">
-            <div class="info-card">
-              <span class="info-icon">🎓</span>
-              <div>
-                <span class="info-label" data-tr="Üniversite" data-en="University">Üniversite</span>
-                <span class="info-value">Akdeniz Üniversitesi</span>
-              </div>
+          <div class="about-lang-pills">
+            <div class="about-pill">
+              <strong data-tr="Türkçe" data-en="Turkish">Türkçe</strong> ·
+              <span data-tr="Ana Dil" data-en="Native">Ana Dil</span>
             </div>
-            <div class="info-card">
-              <span class="info-icon">📚</span>
-              <div>
-                <span class="info-label" data-tr="Bölüm" data-en="Department">Bölüm</span>
-                <span class="info-value" data-tr="Yönetim Bilişim Sistemleri"
-                  data-en="Management Information Systems">Yönetim Bilişim Sistemleri</span>
-              </div>
-            </div>
-            <div class="info-card">
-              <span class="info-icon">📍</span>
-              <div>
-                <span class="info-label" data-tr="Konum" data-en="Location">Konum</span>
-                <span class="info-value">Antalya, Türkiye</span>
-              </div>
-            </div>
-            <div class="info-card">
-              <span class="info-icon">🎯</span>
-              <div>
-                <span class="info-label" data-tr="Sınıf" data-en="Year">Sınıf</span>
-                <span class="info-value" data-tr="3. Sınıf" data-en="3rd Year">3. Sınıf</span>
-              </div>
+            <div class="about-pill">
+              <strong data-tr="İngilizce" data-en="English">İngilizce</strong> ·
+              <span data-tr="Temel Seviye (A2)" data-en="Elementary (A2)">Temel Seviye (A2)</span>
             </div>
           </div>
         </div>
-        <div class="about-card-visual">
-          <div class="code-card">
-            <div class="code-header">
-              <span class="code-dot red"></span>
-              <span class="code-dot yellow"></span>
-              <span class="code-dot green"></span>
-              <span class="code-filename">about_irmak.js</span>
+
+        <div class="code-card">
+          <div class="code-header">
+            <div class="code-dots">
+              <span class="code-dot"></span>
+              <span class="code-dot"></span>
+              <span class="code-dot"></span>
             </div>
-            <pre class="code-body"><code><span class="c-purple">const</span> <span class="c-blue">irmak</span> = {
-  <span class="c-green">name</span>: <span class="c-pink">"Irmak Ertaş"</span>,
-<span class="c-green">university</span>: <span class="c-pink" data-tr="&quot;Akdeniz Üniversitesi&quot;" data-en="&quot;Akdeniz University&quot;">"Akdeniz Üniversitesi"</span>,
-<span class="c-green">department</span>: <span class="c-pink" data-tr="&quot;YBS&quot;" data-en="&quot;MIS&quot;">"YBS"</span>
-  <span class="c-green">year</span>: <span class="c-orange">3</span>,
-  <span class="c-green">location</span>: <span class="c-pink">"Antalya, TR 🌊"</span>,
-  <span class="c-green">skills</span>: [
-    <span class="c-pink">"HTML & CSS"</span>,
-    <span class="c-pink">"JavaScript"</span>,
-    <span class="c-pink">"React"</span>,
-    <span class="c-pink">"Firebase"</span>,
-    <span class="c-pink">"SQL"</span>,
-    <span class="c-pink">"LibGDX"</span>,
-    <span class="c-pink">"Java"</span>,
-    <span class="c-pink">"Kotlin"</span>,
-    <span class="c-pink">"Android Studio"</span>
-  ],
-  <span class="c-green">passions</span>: [
-    <span class="c-pink">"Web Dev"</span>,
-    <span class="c-pink">"Mobile Apps"</span>
-  ],
-  <span class="c-green">available</span>: <span class="c-orange">true</span>
-};</code></pre>
+            <span class="code-filename">whoami.yml</span>
+            <span class="code-readonly">READ-ONLY</span>
           </div>
+          <pre class="code-body"><code><span class="y-key">user:</span> <span class="y-val">irmak-ertas</span>
+<span class="y-key">role:</span> <span class="y-accent" data-tr="Web &amp; Mobil Geliştirici @ YBS 3. Sınıf" data-en="Web &amp; Mobile Developer @ MIS 3rd Year">Web &amp; Mobil Geliştirici @ YBS 3. Sınıf</span>
+<span class="y-key">location:</span> <span class="y-val">Antalya, Türkiye</span>
+
+<span class="y-key">focus:</span>
+  - <span class="y-val" data-tr="Full-Stack Web Geliştirme" data-en="Full-Stack Web Development">Full-Stack Web Geliştirme</span>
+  - <span class="y-val" data-tr="Android &amp; React Native Mobil Uygulamalar" data-en="Android &amp; React Native Mobile Apps">Android &amp; React Native Mobil Uygulamalar</span>
+  - <span class="y-val" data-tr="UI/UX &amp; Ürün Tasarımı" data-en="UI/UX &amp; Product Design">UI/UX &amp; Ürün Tasarımı</span>
+  - <span class="y-val" data-tr="Veritabanı &amp; Sistem Analizi" data-en="Database &amp; System Analysis">Veritabanı &amp; Sistem Analizi</span>
+
+<span class="y-key">education:</span>
+  - <span class="y-val" data-tr="Lisans, Yönetim Bilişim Sistemleri — Akdeniz Ünv." data-en="B.Sc., Management Information Systems — Akdeniz Univ.">Lisans, Yönetim Bilişim Sistemleri — Akdeniz Ünv.</span></code></pre>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ========== SKILLS ========== -->
-  <section class="section section-alt" id="skills">
+  <!-- ========== 02 / EXPERIENCE & EDUCATION ========== -->
+  <section class="section" id="education">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag" data-tr="Neler Biliyorum" data-en="What I Know">Neler Biliyorum</span>
-        <h2 class="section-title" data-tr="Yeteneklerim" data-en="My Skills">Yetene<span
-            class="gradient-text">klerim</span></h2>
+        <div class="section-watermark" aria-hidden="true">ROADMAP</div>
+        <span class="section-badge" data-tr="02 / DENEYİM &amp; EĞİTİM" data-en="02 / EXPERIENCE &amp; EDUCATION">02 / DENEYİM &amp; EĞİTİM</span>
+        <h2 class="section-title" data-tr="Deneyim &amp; Eğitim" data-en="Experience &amp; Education">Deneyim &amp; <span class="accent-word">Eğitim</span></h2>
       </div>
-      <div class="skills-grid">
 
-        <!-- HTML & CSS — 3 proje, temel web, güçlü -->
-        <div class="skill-card">
-          <div class="skill-icon-wrap" style="--c:#e34c26">
-            <svg viewBox="0 0 24 24" fill="currentColor">
-              <path
-                d="M4 0l1.5 17 6.5 2 6.5-2L20 0H4zm13.3 5.3l-.3 3H9l.2 2.3h7.6l-.8 8.5-4 1.1-4-1.1-.3-3.3h2.5l.1 1.5 1.7.5 1.7-.5.2-2.5H6.8L6 5.3h11.3z" />
-            </svg>
-          </div>
-          <div class="skill-info">
-            <div class="skill-name-row">
-              <span class="skill-name">HTML &amp; CSS</span>
-            </div>
-            <div class="skill-bar">
-              <div class="skill-fill" style="--pct:82%;--c:#e34c26"></div>
-            </div>
-          </div>
-        </div>
-
-        <!-- JavaScript — 3 proje -->
-        <div class="skill-card">
-          <div class="skill-icon-wrap" style="--c:#f7df1e">
-            <svg viewBox="0 0 24 24" fill="currentColor">
-              <path
-                d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z" />
-            </svg>
-          </div>
-          <div class="skill-info">
-            <div class="skill-name-row">
-              <span class="skill-name">JavaScript</span>
-            </div>
-            <div class="skill-bar">
-              <div class="skill-fill" style="--pct:70%;--c:#f7df1e"></div>
-            </div>
-          </div>
-        </div>
-
-        <!-- React Native — 3 proje -->
-        <div class="skill-card">
-          <div class="skill-icon-wrap" style="--c:#61dafb">
-            <svg viewBox="0 0 24 24" fill="currentColor">
-              <path
-                d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.41 0-.783.093-1.106.278-1.375.793-1.683 3.264-.973 6.365C1.98 8.917 0 10.42 0 12.004c0 1.59 1.99 3.097 5.043 4.03-.704 3.113-.39 5.588.988 6.38.32.187.69.275 1.102.275 1.345 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.41 0 .783-.09 1.106-.275 1.374-.792 1.683-3.263.973-6.365C22.02 15.096 24 13.59 24 12.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38-.318-.184-.688-.277-1.092-.278zm-.005 1.09c.735 0 1.445.416 1.445 3.354 0 .92-.108 1.937-.311 2.993a18.85 18.85 0 0 0-.427-.064 30.19 30.19 0 0 0-.951-.096 29.23 29.23 0 0 0-1.463-.058c-.468-.713-.962-1.4-1.487-2.046.553-.558 1.097-1.06 1.617-1.489 1.036-.861 1.99-1.594 1.577-1.594zm-10.56 0c-.413 0-.76.222-.76.22 0 0 .54.733 1.577 1.594.52.43 1.064.931 1.617 1.49-.525.645-1.02 1.332-1.487 2.044-.525.015-1.008.038-1.463.059-.318.014-.638.034-.951.096a18.85 18.85 0 0 0-.427.064c-.203-1.056-.31-2.073-.31-2.993 0-2.938.71-3.354 1.445-3.354zm5.307 3.99c.289.003.578.013.865.027a29.41 29.41 0 0 1 .77.066 23.6 23.6 0 0 1-.771.066 29.41 29.41 0 0 1-.864.027zm3.483 1.648a32.23 32.23 0 0 1 .627 1.127c-.206.016-.414.03-.624.042a35.7 35.7 0 0 0-.003-1.17zm-6.966 0c0 .392-.003.784 0 1.17-.21-.012-.418-.026-.624-.042.182-.38.393-.757.624-1.128zm9.726 1.584c.186.352.36.705.52 1.056a20.01 20.01 0 0 1-.874.256c-.17-.356-.35-.71-.541-1.06.31-.083.607-.166.895-.252zm-12.485 0c.288.086.585.169.895.252-.19.35-.37.704-.54 1.06a20.01 20.01 0 0 1-.874-.256c.16-.351.334-.704.52-1.056zM12 15.71c.438 0 .869-.012 1.294-.034-.416.672-.84 1.28-1.294 1.8-.454-.52-.878-1.128-1.294-1.8.425.022.856.034 1.294.034z" />
-            </svg>
-          </div>
-          <div class="skill-info">
-            <div class="skill-name-row">
-              <span class="skill-name">React Native</span>
-            </div>
-            <div class="skill-bar">
-              <div class="skill-fill" style="--pct:62%;--c:#61dafb"></div>
-            </div>
-          </div>
-        </div>
-
-        <!-- SQL — YBS öğrencisi, ders + proje -->
-        <div class="skill-card">
-          <div class="skill-icon-wrap" style="--c:#336791">
-            <svg viewBox="0 0 24 24" fill="currentColor">
-              <path
-                d="M17.128 0a10.134 10.134 0 0 0-2.755.403l-.063.02A10.922 10.922 0 0 0 12.6.258C11.422.238 10.41.524 9.594 1.101L9.5 1.166C7.5 1.35 5.633 2.295 4.24 3.646 2.495 5.38 1.52 7.624 1.47 9.94c-.055 2.048.52 3.874 1.662 5.272.59.72 1.613 1.58 2.7 1.728.438.07.81-.04 1.08-.298a.87.87 0 0 0 .35-.598l.008-.078c.118-1.286-.044-2.187-.186-3.006-.11-.632-.21-1.226-.18-1.924.072-1.816 1.42-3.23 3.026-3.23.37 0 .744.07 1.106.202 1.03.381 1.754 1.283 1.95 2.374.14.779.067 1.54-.09 2.18-.312 1.24-.343 2.335-.104 3.355.09.37.318 1.2 1.102 1.588.44.22.91.27 1.36.15.775-.21 1.36-.89 1.77-2.016.343-.958.507-2.03.507-3.26 0-1.466-.39-2.82-1.11-3.82a5.077 5.077 0 0 0-.925-1.002c.326-.024.66-.035 1-.035.877 0 1.743.126 2.58.375 3.04.892 4.75 3.597 4.75 7.55 0 1.84-.364 3.5-1.05 4.84-.617 1.215-1.48 2.14-2.52 2.712a5.18 5.18 0 0 1-2.604.666c-1.26 0-2.516-.463-3.586-1.302-.83-.648-1.428-1.46-1.753-2.406l-.114-.335-.328-.127a3.31 3.31 0 0 0-.637-.164c-.265-.04-.5-.013-.66.076-.225.125-.325.37-.275.656.11.633.455 1.22 1.007 1.745 1.136 1.077 2.656 1.656 4.276 1.656.757 0 1.532-.145 2.264-.432 1.132-.44 2.165-1.21 2.99-2.233C23.59 17.086 24 15.2 24 13.08c0-2.57-.61-4.665-1.815-6.172C20.967 5.36 19.304 4.37 17.128 4.37a7.79 7.79 0 0 0-2.082.28 6.085 6.085 0 0 0-2.95-2.197 6.8 6.8 0 0 0-1.64-.405c.37-.196.776-.34 1.214-.427.723-.143 1.48-.143 2.198-.005 1.263.243 2.37.87 3.194 1.815.835.96 1.29 2.225 1.29 3.64 0 .45-.044.898-.13 1.333a4.15 4.15 0 0 1 .56-.037c.263 0 .52.022.77.065a8.45 8.45 0 0 0 .085-.898c.04-.658.006-1.29-.098-1.874-.26-1.475-1.025-2.73-2.205-3.63A6.67 6.67 0 0 0 17.128 0z" />
-            </svg>
-          </div>
-          <div class="skill-info">
-            <div class="skill-name-row">
-              <span class="skill-name">SQL / Veritabanı</span>
-            </div>
-            <div class="skill-bar">
-              <div class="skill-fill" style="--pct:78%;--c:#336791"></div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Microsoft Office — YBS öğrencisi, aktif kullanım -->
-        <div class="skill-card">
-          <div class="skill-icon-wrap" style="--c:#d83b01">
-            <svg viewBox="0 0 24 24" fill="currentColor">
-              <rect x="2" y="2" width="9.5" height="9.5" />
-              <rect x="12.5" y="2" width="9.5" height="9.5" />
-              <rect x="2" y="12.5" width="9.5" height="9.5" />
-              <rect x="12.5" y="12.5" width="9.5" height="9.5" />
-            </svg>
-          </div>
-          <div class="skill-info">
-            <div class="skill-name-row">
-              <span class="skill-name">Microsoft Office</span>
-            </div>
-            <div class="skill-bar">
-              <div class="skill-fill" style="--pct:100%;--c:#d83b01"></div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Java — 2 proje -->
-        <div class="skill-card">
-          <div class="skill-icon-wrap" style="--c:#f89820">
-            <svg viewBox="0 0 24 24" fill="currentColor">
-              <path
-                d="M8.851 18.56s-.917.534.653.714c1.902.218 2.874.187 4.969-.211 0 0 .552.346 1.321.646-4.699 2.013-10.633-.118-6.943-1.149M8.276 15.933s-1.028.761.542.924c2.032.209 3.636.227 6.413-.308 0 0 .384.389.987.602-5.679 1.661-12.007.13-7.942-1.218M13.116 11.475c1.158 1.333-.304 2.533-.304 2.533s2.939-1.518 1.589-3.418c-1.261-1.772-2.228-2.652 3.007-5.688 0-.001-8.216 2.051-4.292 6.573M19.33 20.504s.679.559-.747.991c-2.712.822-11.288 1.069-13.669.033-.856-.373.75-.89 1.254-.998.527-.114.828-.093.828-.093-.953-.671-6.156 1.317-2.643 1.887 9.58 1.553 17.462-.7 14.977-1.82M9.292 13.21s-4.362 1.036-1.544 1.412c1.189.159 3.561.123 5.77-.062 1.806-.152 3.618-.477 3.618-.477s-.637.272-1.098.587c-4.429 1.165-12.986.623-10.522-.568 2.082-1.006 3.776-.892 3.776-.892M17.116 17.584c4.503-2.34 2.421-4.589.968-4.285-.355.074-.515.138-.515.138s.132-.207.385-.297c2.875-1.011 5.086 2.981-.928 4.562 0-.001.07-.062.09-.118M14.401 0s2.494 2.494-2.365 6.33c-3.896 3.077-.888 4.832-.001 6.836-2.274-2.053-3.943-3.858-2.824-5.539 1.644-2.469 6.197-3.665 5.19-7.627M9.734 23.924c4.322.277 10.959-.153 11.116-2.198 0 0-.302.775-3.572 1.391-3.688.694-8.239.613-10.937.168 0-.001.553.457 3.393.639" />
-            </svg>
-          </div>
-          <div class="skill-info">
-            <div class="skill-name-row">
-              <span class="skill-name">Java</span>
-            </div>
-            <div class="skill-bar">
-              <div class="skill-fill" style="--pct:64%;--c:#f89820"></div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Firebase — 3 proje -->
-        <div class="skill-card">
-          <div class="skill-icon-wrap" style="--c:#FFCA28">
-            <svg viewBox="0 0 24 24" fill="currentColor">
-              <path
-                d="M3.89 15.672L6.255.461A.542.542 0 0 1 7.27.288l2.543 4.771zm16.794 3.692l-2.25-14a.54.54 0 0 0-.919-.295L3.316 19.365l7.856 4.427a1.621 1.621 0 0 0 1.588 0zM14.3 7.147l-1.82-3.482a.542.542 0 0 0-.96 0L3.53 17.984z" />
-            </svg>
-          </div>
-          <div class="skill-info">
-            <div class="skill-name-row">
-              <span class="skill-name">Firebase</span>
-            </div>
-            <div class="skill-bar">
-              <div class="skill-fill" style="--pct:66%;--c:#FFCA28"></div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Android Studio — 2 proje -->
-        <div class="skill-card">
-          <div class="skill-icon-wrap" style="--c:#3DDC84">
-            <svg viewBox="0 0 24 24" fill="currentColor">
-              <path
-                d="M17.523 15.341a5.322 5.322 0 0 1-5.321 5.322 5.322 5.322 0 0 1-5.321-5.322 5.322 5.322 0 0 1 5.321-5.322 5.322 5.322 0 0 1 5.321 5.322zm1.338 0a6.66 6.66 0 0 0-6.659-6.66 6.66 6.66 0 0 0-6.66 6.66 6.66 6.66 0 0 0 6.66 6.659 6.66 6.66 0 0 0 6.659-6.659zm-13.32 0c0-3.677 2.983-6.66 6.66-6.66s6.66 2.983 6.66 6.66-2.983 6.659-6.66 6.659-6.66-2.982-6.66-6.659zM3.152 7.531L1.6 4.786a.268.268 0 0 1 .099-.366.268.268 0 0 1 .366.099l1.572 2.722a9.615 9.615 0 0 1 4.534-1.131 9.628 9.628 0 0 1 4.535 1.13l1.57-2.72a.267.267 0 0 1 .366-.1.267.267 0 0 1 .099.366L12.79 7.53a9.496 9.496 0 0 1 4.42 5.19H.774a9.495 9.495 0 0 1 2.378-5.189zm6.02-2.842a.66.66 0 0 1-.659.66.66.66 0 0 1-.66-.66.66.66 0 0 1 .66-.659.66.66 0 0 1 .659.66zm5.321 0a.66.66 0 0 1-.659.66.66.66 0 0 1-.659-.66.66.66 0 0 1 .659-.659.66.66 0 0 1 .659.66z" />
-            </svg>
-          </div>
-          <div class="skill-info">
-            <div class="skill-name-row">
-              <span class="skill-name">Android Studio</span>
-            </div>
-            <div class="skill-bar">
-              <div class="skill-fill" style="--pct:62%;--c:#3DDC84"></div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Kotlin — 1 proje -->
-        <div class="skill-card">
-          <div class="skill-icon-wrap" style="--c:#7F52FF">
-            <svg viewBox="0 0 24 24" fill="currentColor">
-              <path d="M24 24H0V0h24L12 12z" />
-            </svg>
-          </div>
-          <div class="skill-info">
-            <div class="skill-name-row">
-              <span class="skill-name">Kotlin</span>
-            </div>
-            <div class="skill-bar">
-              <div class="skill-fill" style="--pct:48%;--c:#7F52FF"></div>
-            </div>
-          </div>
-        </div>
-
-        <!-- LibGDX — 1 proje -->
-        <div class="skill-card">
-          <div class="skill-icon-wrap" style="--c:#e74c3c">
-            <svg viewBox="0 0 24 24" fill="currentColor">
-              <path
-                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z" />
-            </svg>
-          </div>
-          <div class="skill-info">
-            <div class="skill-name-row">
-              <span class="skill-name">LibGDX</span>
-            </div>
-            <div class="skill-bar">
-              <div class="skill-fill" style="--pct:42%;--c:#e74c3c"></div>
-            </div>
-          </div>
-        </div>
-
+      <div class="roadmap-subbadge">
+        <span class="roadmap-subbadge-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="7" width="20" height="14" rx="2" ry="2" />
+            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+          </svg>
+        </span>
+        <span data-tr="İŞ DENEYİMİ" data-en="WORK EXPERIENCE">İŞ DENEYİMİ</span>
       </div>
-    </div>
-  </section>
 
-
-
-
-  <!-- ========== EDUCATION ========== -->
-  <section class="section roadmap-orbits" id="education">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag" data-tr="Akademik Geçmişim" data-en="Academic Background">Akademik Geçmişim</span>
-        <h2 class="section-title" data-tr="Eğitim" data-en="Education">Eğitim<span class="gradient-text"></span></h2>
-      </div>
       <div class="timeline">
         <div class="timeline-item">
           <div class="timeline-dot"></div>
           <div class="timeline-card">
-            <div class="timeline-badge" data-tr="Devam Ediyor" data-en="In Progress">Devam Ediyor</div>
-            <h3 data-tr="Yönetim Bilişim Sistemleri" data-en="Management Information Systems">Yönetim Bilişim Sistemleri
-            </h3>
-            <p class="timeline-org" data-tr="Akdeniz Üniversitesi" data-en="Akdeniz University">Akdeniz Üniversitesi</p>
-            <p class="timeline-date">2024 — 2028</p>
-            <p class="timeline-desc"
-              data-tr="Veri tabanı yönetimi, sistem analizi, yazılım geliştirme, proje yönetimi ve iş zekası alanlarında kapsamlı eğitim alıyorum."
-              data-en="Receiving comprehensive training in database management, system analysis, software development, project management, and business intelligence.">
-              Veri tabanı yönetimi, sistem analizi, yazılım geliştirme, proje yönetimi ve iş zekası alanlarında kapsamlı
-              eğitim alıyorum.
-            </p>
+            <div class="timeline-card-top">
+              <span class="timeline-org-pill">
+                <strong>Tamasal Yapı İnşaat Limited Şirketi</strong> · Ankara, Türkiye
+              </span>
+              <span class="timeline-date-pill" data-tr="Haz 2025 · 1 ay" data-en="Jun 2025 · 1 mo">Haz 2025 · 1 ay</span>
+            </div>
+            <h3 data-tr="Yönetici Asistanı (Stajyer)" data-en="Executive Assistant (Intern)">Yönetici Asistanı (Stajyer)</h3>
+            <ul class="timeline-bullets">
+              <li data-tr="Ankara ofisinde tam zamanlı stajyer olarak yönetici asistanlığı ve günlük operasyonel süreçlere destek."
+                data-en="Supported executive assistance and daily operational workflows as an on-site intern at the Ankara office.">
+                Ankara ofisinde tam zamanlı stajyer olarak yönetici asistanlığı ve günlük operasyonel süreçlere destek.
+              </li>
+              <li data-tr="Kurumsal yazışmalar, dokümantasyon takibi ve ofis içi koordinasyon süreçlerinin yürütülmesi."
+                data-en="Managed corporate correspondence, documentation tracking, and internal office coordination.">
+                Kurumsal yazışmalar, dokümantasyon takibi ve ofis içi koordinasyon süreçlerinin yürütülmesi.
+              </li>
+            </ul>
+            <div class="pill-tags">
+              <span class="pill-tag" data-tr="Stajyer" data-en="Intern">Stajyer</span>
+              <span class="pill-tag" data-tr="Ofiste" data-en="On-site">Ofiste</span>
+              <span class="pill-tag" data-tr="Operasyon &amp; Koordinasyon" data-en="Operations &amp; Coordination">Operasyon &amp; Koordinasyon</span>
+              <span class="pill-tag">Microsoft Office</span>
+            </div>
           </div>
         </div>
+      </div>
+
+      <div class="roadmap-subbadge">
+        <span class="roadmap-subbadge-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+            <path d="M6 12v5c3 3 9 3 12 0v-5" />
+          </svg>
+        </span>
+        <span data-tr="AKADEMİK EĞİTİM" data-en="ACADEMIC EDUCATION">AKADEMİK EĞİTİM</span>
+      </div>
+
+      <div class="timeline">
         <div class="timeline-item">
           <div class="timeline-dot"></div>
           <div class="timeline-card">
-            <div class="timeline-badge complete" data-tr="Mezun" data-en="Graduated">Mezun</div>
-            <h3 data-tr="Lise Eğitimim" data-en="High School">Lise Eğitimim</h3>
-            <p class="timeline-org" data-tr="Açık Öğretim" data-en="Distance Education">Açık Öğretim</p>
-            <p class="timeline-date">2023 - 2024</p>
-            <p class="timeline-org" data-tr="Akev Koleji" data-en="Akev College">Akev Koleji</p>
-            <p class="timeline-date">2020 — 2023</p>
-            <p class="timeline-desc"
-              data-tr="Matematik, Türkçe ve sosyal bilimler alanlarında sağlam bir akademik temel oluşturdum. Üniversite sınavına hazırlanarak Akdeniz Üniversitesi YBS bölümünü kazandım."
-              data-en="Built a strong academic foundation in mathematics, science and social studies. Prepared for university entrance exams and earned a place in Akdeniz University's MIS department.">
-              Matematik, fen ve sosyal bilimler alanlarında sağlam bir akademik temel oluşturdum. Üniversite sınavına
-              hazırlanarak Akdeniz Üniversitesi YBS bölümünü kazandım.
-            </p>
+            <div class="timeline-card-top">
+              <span class="timeline-org-pill">
+                <strong data-tr="Akdeniz Üniversitesi" data-en="Akdeniz University">Akdeniz Üniversitesi</strong> · Antalya, Türkiye
+              </span>
+              <span class="timeline-date-pill" data-tr="2024 — 2028 (Devam Ediyor)" data-en="2024 — 2028 (In Progress)">2024 — 2028 (Devam Ediyor)</span>
+            </div>
+            <h3 data-tr="Yönetim Bilişim Sistemleri (Lisans)" data-en="Management Information Systems (B.Sc.)">Yönetim Bilişim Sistemleri (Lisans)</h3>
+            <ul class="timeline-bullets">
+              <li data-tr="Veri tabanı yönetimi, sistem analizi ve tasarımı süreçlerinde uygulamalı akademik eğitim."
+                data-en="Hands-on academic training in database management, system analysis, and software design.">
+                Veri tabanı yönetimi, sistem analizi ve tasarımı süreçlerinde uygulamalı akademik eğitim.
+              </li>
+              <li data-tr="Yazılım geliştirme, web teknolojileri ve mobil uygulama mimarileri üzerine proje tabanlı çalışmalar."
+                data-en="Project-based studies on software development, web technologies, and mobile app architectures.">
+                Yazılım geliştirme, web teknolojileri ve mobil uygulama mimarileri üzerine proje tabanlı çalışmalar.
+              </li>
+              <li data-tr="Proje yönetimi, iş zekası ve veri odaklı karar destek sistemleri konularında yetkinlik geliştirme."
+                data-en="Developing competence in project management, business intelligence, and data-driven decision support systems.">
+                Proje yönetimi, iş zekası ve veri odaklı karar destek sistemleri konularında yetkinlik geliştirme.
+              </li>
+            </ul>
+            <div class="pill-tags">
+              <span class="pill-tag">SQL</span>
+              <span class="pill-tag" data-tr="Sistem Analizi" data-en="System Analysis">Sistem Analizi</span>
+              <span class="pill-tag" data-tr="Yazılım Geliştirme" data-en="Software Dev">Yazılım Geliştirme</span>
+              <span class="pill-tag" data-tr="Proje Yönetimi" data-en="Project Management">Proje Yönetimi</span>
+              <span class="pill-tag" data-tr="İş Zekası" data-en="Business Intelligence">İş Zekası</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="roadmap-subbadge">
+        <span class="roadmap-subbadge-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+          </svg>
+        </span>
+        <span data-tr="LİSE EĞİTİMİ" data-en="HIGH SCHOOL">LİSE EĞİTİMİ</span>
+      </div>
+
+      <div class="edu-grid">
+        <div class="edu-mini-card">
+          <div class="edu-mini-title" data-tr="Açık Öğretim Lisesi" data-en="Open High School">Açık Öğretim Lisesi</div>
+          <div class="edu-mini-sub" data-tr="Mezun · Üniversite Hazırlık &amp; YBS Yerleşimi" data-en="Graduated · University Prep &amp; MIS Placement">Mezun · Üniversite Hazırlık &amp; YBS Yerleşimi</div>
+          <div class="edu-mini-date">2023 — 2024</div>
+        </div>
+        <div class="edu-mini-card">
+          <div class="edu-mini-title" data-tr="Akev Koleji" data-en="Akev College">Akev Koleji</div>
+          <div class="edu-mini-sub" data-tr="Matematik, Fen ve Sosyal Bilimler Temeli" data-en="Mathematics, Science &amp; Social Studies Foundation">Matematik, Fen ve Sosyal Bilimler Temeli</div>
+          <div class="edu-mini-date">2020 — 2023</div>
+        </div>
+      </div>
+
+      <div class="roadmap-subbadge" style="margin-top: 2.5rem;">
+        <span class="roadmap-subbadge-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+            <circle cx="9" cy="7" r="4" />
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+          </svg>
+        </span>
+        <span data-tr="TOPLULUK &amp; GÖNÜLLÜ ÇALIŞMA" data-en="COMMUNITY &amp; VOLUNTEERING">TOPLULUK &amp; GÖNÜLLÜ ÇALIŞMA</span>
+      </div>
+
+      <div class="edu-grid">
+        <a href="https://akdenizsiber.com/" target="_blank" rel="noopener noreferrer" class="edu-mini-card">
+          <div class="edu-mini-title">
+            <span data-tr="Akdeniz Siber Güvenlik Topluluğu" data-en="Akdeniz Cyber Security Community">Akdeniz Siber Güvenlik Topluluğu</span>
+            <span style="margin-left: auto; color: var(--accent-light); font-size: 0.9rem;">↗</span>
+          </div>
+          <div class="edu-mini-sub" data-tr="Medya ve Tasarım Departmanı Koordinatör Yardımcısı · Bilim ve Teknoloji" data-en="Deputy Coordinator, Media &amp; Design Dept. · Science and Technology">Medya ve Tasarım Departmanı Koordinatör Yardımcısı · Bilim ve Teknoloji</div>
+          <div class="edu-mini-date" data-tr="Nis 2026 — Devam Ediyor" data-en="Apr 2026 — Present">Nis 2026 — Devam Ediyor</div>
+        </a>
+        <div class="edu-mini-card">
+          <div class="edu-mini-title" data-tr="Akdeniz Üniversitesi Bilgisayar Topluluğu" data-en="Akdeniz University Computer Society">Akdeniz Üniversitesi Bilgisayar Topluluğu</div>
+          <div class="edu-mini-sub" data-tr="Medya ve Tasarım Departmanı Koordinatör Yardımcısı · Bilim ve Teknoloji" data-en="Deputy Coordinator, Media &amp; Design Dept. · Science and Technology">Medya ve Tasarım Departmanı Koordinatör Yardımcısı · Bilim ve Teknoloji</div>
+          <div class="edu-mini-date" data-tr="Eyl 2024 — Nis 2025 · 8 ay" data-en="Sep 2024 — Apr 2025 · 8 mos">Eyl 2024 — Nis 2025 · 8 ay</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 03 / SKILLS ========== -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-watermark" aria-hidden="true">SKILLS</div>
+        <span class="section-badge" data-tr="03 / YETKİNLİKLER" data-en="03 / SKILLS">03 / YETKİNLİKLER</span>
+        <h2 class="section-title" data-tr="Teknik Yetkinlikler &amp; Araçlar" data-en="Technical Skills &amp; Tools">Teknik Yetkinlikler <span class="accent-word">&amp; Araçlar</span></h2>
+        <p class="section-subtitle"
+          data-tr="Web, mobil, oyun geliştirme ve veri yönetimi projelerinde aktif olarak kullandığım teknolojiler."
+          data-en="Technologies and tools actively used across web, mobile, game development, and data management projects.">
+          Web, mobil, oyun geliştirme ve veri yönetimi projelerinde aktif olarak kullandığım teknolojiler.
+        </p>
+      </div>
+
+      <div class="skills-category-grid">
+        <!-- Category 1 -->
+        <div class="skill-category-card">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="14" rx="2" />
+                <line x1="8" y1="21" x2="16" y2="21" />
+                <line x1="12" y1="17" x2="12" y2="21" />
+              </svg>
+            </span>
+            <span class="skill-cat-code">WEB_FRONTEND</span>
+          </div>
+          <h3 class="skill-cat-title" data-tr="Web &amp; Arayüz Geliştirme" data-en="Web &amp; Frontend Development">Web &amp; Arayüz Geliştirme</h3>
+          <div class="pill-tags">
+            <span class="pill-tag">HTML5</span>
+            <span class="pill-tag">CSS3</span>
+            <span class="pill-tag">JavaScript (ES6+)</span>
+            <span class="pill-tag">React</span>
+            <span class="pill-tag">Responsive Design</span>
+            <span class="pill-tag">UI/UX Design</span>
+            <span class="pill-tag">Node.js</span>
+            <span class="pill-tag">Express.js</span>
+          </div>
+        </div>
+
+        <!-- Category 2 -->
+        <div class="skill-category-card">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="5" y="2" width="14" height="20" rx="2" />
+                <line x1="12" y1="18" x2="12.01" y2="18" />
+              </svg>
+            </span>
+            <span class="skill-cat-code">MOBILE_GAME</span>
+          </div>
+          <h3 class="skill-cat-title" data-tr="Mobil &amp; Oyun Geliştirme" data-en="Mobile &amp; Game Development">Mobil &amp; Oyun Geliştirme</h3>
+          <div class="pill-tags">
+            <span class="pill-tag">Android Studio</span>
+            <span class="pill-tag">Java</span>
+            <span class="pill-tag">Kotlin</span>
+            <span class="pill-tag">React Native</span>
+            <span class="pill-tag">LibGDX</span>
+            <span class="pill-tag">2D Game Loop</span>
+            <span class="pill-tag">Google Play Console</span>
+          </div>
+        </div>
+
+        <!-- Category 3 -->
+        <div class="skill-category-card">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <ellipse cx="12" cy="5" rx="9" ry="3" />
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+              </svg>
+            </span>
+            <span class="skill-cat-code">DATA_INFRA</span>
+          </div>
+          <h3 class="skill-cat-title" data-tr="Veritabanı, Bulut &amp; Araçlar" data-en="Database, Cloud &amp; Tools">Veritabanı, Bulut &amp; Araçlar</h3>
+          <div class="pill-tags">
+            <span class="pill-tag">SQL</span>
+            <span class="pill-tag">PostgreSQL</span>
+            <span class="pill-tag">Supabase</span>
+            <span class="pill-tag">Firebase</span>
+            <span class="pill-tag">Cloudflare</span>
+            <span class="pill-tag">Git &amp; GitHub</span>
+            <span class="pill-tag">Microsoft Office</span>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- ========== PROJECTS ========== -->
-  <section class="section section-alt" id="projects">
+  <!-- ========== 04 / PROJECTS ========== -->
+  <section class="section" id="projects">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag" data-tr="Neler Yaptım" data-en="What I've Built">Neler Yaptım</span>
-        <h2 class="section-title" data-tr="Projelerim" data-en="My Projects">Projele<span
-            class="gradient-text">rim</span></h2>
+        <div class="section-watermark" aria-hidden="true">PROJECTS</div>
+        <span class="section-badge" data-tr="04 / PROJELER" data-en="04 / PROJECTS">04 / PROJELER</span>
+        <h2 class="section-title" data-tr="Projelerim" data-en="My Projects">Proje<span class="accent-word">lerim</span></h2>
+        <p class="section-subtitle"
+          data-tr="Geliştirdiğim ve yayına aldığım web, mobil uygulama ve 2D oyun çalışmaları."
+          data-en="Web applications, mobile apps, and 2D game projects I have built and shipped.">
+          Geliştirdiğim ve yayına aldığım web, mobil uygulama ve 2D oyun çalışmaları.
+        </p>
       </div>
+
       <div class="projects-filter">
         <button class="filter-btn active" data-filter="all" data-tr="Tümü" data-en="All">Tümü</button>
         <button class="filter-btn" data-filter="mobile" data-tr="Mobil" data-en="Mobile">Mobil</button>
         <button class="filter-btn" data-filter="web" data-tr="Web" data-en="Web">Web</button>
         <button class="filter-btn" data-filter="game" data-tr="Oyun" data-en="Game">Oyun</button>
       </div>
+
       <div class="projects-grid" id="projectsGrid">
 
         <!-- Play Store App -->
@@ -508,8 +444,8 @@
             <img src="assets/neyesem_logo.png" alt="Ne Yesem? | Tarif Asistanı"
               class="project-img project-img-contain" />
             <div class="project-overlay">
-              <a href="https://play.google.com/store/apps/details?id=com.irmakertas.neyesem&amp;pli=1" class="proj-link"
-                id="projLinkPlayStore" data-tr="Play Store'da Gör" data-en="View on Play Store">
+              <a href="https://play.google.com/store/apps/details?id=com.irmakertas.neyesem&amp;pli=1"
+                target="_blank" rel="noopener noreferrer" class="proj-link" id="projLinkPlayStore">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                   <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
                   <polyline points="15 3 21 3 21 9" />
@@ -520,18 +456,15 @@
             </div>
           </div>
           <div class="project-info">
-            <div class="project-tags">
-              <span class="tag tag-mobile">Mobile</span>
+            <div class="project-card-top">
+              <span class="tag tag-mobile" data-tr="Mobil" data-en="Mobile">Mobil</span>
             </div>
             <h3 class="project-title" data-tr="Ne Yesem? | Tarif Asistanı"
               data-en="What Should I Eat? | Recipe Assistant">Ne Yesem? | Tarif Asistanı</h3>
             <p class="project-desc"
-              data-tr="İlk mobil uygulama projem olan 'Ne Yesem?', mutfakta karar vermeyi kolaylaştıran akıllı bir asistan. Kararsız kalanlar için 'Zar At' seçeneğiyle günün menüsünü belirlerken, gelişmiş kamera özelliği sayesinde evdeki malzemeleri taratabiliyor. Uygulama, taranan malzemelerle en çok eşleşen yemek tariflerini uyum oranlarıyla birlikte sunarak kullanıcıya özel bir deneyim sağlıyor."
-              data-en="My first mobile application project, 'Ne Yesem?', is a smart assistant that simplifies decision-making in the kitchen. For those who are undecided, it determines the menu of the day with the 'Roll a Die' option, while its advanced camera feature can scan ingredients at home. The application provides a personalized experience by suggesting recipes that match the scanned ingredients best, along with their compatibility rates.">
-              İlk mobil uygulama projem olan 'Ne Yesem?', mutfakta karar vermeyi kolaylaştıran akıllı bir asistan.
-              Kararsız kalanlar için 'Zar At' seçeneğiyle günün menüsünü belirlerken, gelişmiş kamera özelliği sayesinde
-              evdeki malzemeleri taratabiliyor. Uygulama, taranan malzemelerle en çok eşleşen yemek tariflerini uyum
-              oranlarıyla birlikte sunarak kullanıcıya özel bir deneyim sağlıyor.
+              data-tr="Mutfakta karar vermeyi kolaylaştıran akıllı asistan. 'Zar At' seçeneğiyle günün menüsünü belirlerken, kamera özelliğiyle evdeki malzemeleri taratıp en uyumlu tarifleri sunar."
+              data-en="A smart kitchen assistant that simplifies meal decisions with a 'Roll a Die' option and camera ingredient scanning to suggest matching recipes.">
+              Mutfakta karar vermeyi kolaylaştıran akıllı asistan. 'Zar At' seçeneğiyle günün menüsünü belirlerken, kamera özelliğiyle evdeki malzemeleri taratıp en uyumlu tarifleri sunar.
             </p>
             <div class="project-tech">
               <span>Java</span>
@@ -547,12 +480,12 @@
             <img src="assets/tart5.png" alt="TartCafe | Uçtan Uca Restoran Yönetim Sistemi" class="project-img" />
             <div class="project-overlay">
               <a href="#" class="proj-link open-modal-btn" id="projLinkTartCafe"
-                data-title-tr="TartCafe | Uçtan Uca Restoran Yönetim Sistemi "
+                data-title-tr="TartCafe | Uçtan Uca Restoran Yönetim Sistemi"
                 data-title-en="TartCafe | End-to-End Restaurant Management System"
-                data-desc-tr="Arkadaşım ile birlikte geliştirdiğimiz TartCafe; müşterilerin QR kod üzerinden menüye erişebildiği, işletme menüsünün yönetim panelinden anlık düzenlenebildiği ve restoran operasyonlarını uçtan uca dijitalleştirmeyi hedefleyen kapsamlı bir yazılım projesidir. QR menüden yönetim paneline, garson sipariş ekranından POS/kasa sistemine ve termal yazıcı entegrasyonuna kadar tüm restoran operasyonlarını bir araya getiren bütünleşik bir yazılım mimarisine sahiptir. Geliştirme sürecinde yapay zekâ araçlarından da aktif olarak yararlanılmıştır."
-                data-desc-en="Developed in collaboration with my friend, TartCafe is a comprehensive restaurant management software that digitizes restaurant operations. It integrates dynamic QR menu access for customers, real-time admin menu management, a waiter ordering panel, POS/checkout system, and thermal printer integration into a unified software architecture with AI-assisted engineering."
-                data-features-tr="Mobil Uyumlu Dinamik QR Menü (tartcafe.tr),Kapsamlı Yönetim ve Ürün/Kategori Paneli,Garson Paneli ve Masa/Sipariş Yönetimi,POS / Kasa Sistemi (Nakit/Kart/Parçalı Tahsilat ve Gün Sonu Raporlama),Termal Yazıcı ve İstasyon Yönlendirme Entegrasyonu,PostgreSQL & Supabase ile Güçlü Veri Yönetimi,Cloudflare Üzerinde Yüksek Performanslı Dağıtım"
-                data-features-en="Mobile-Friendly Dynamic QR Menu (tartcafe.tr),Comprehensive Admin Product & Category Panel,Waiter Table & Live Order Management System,POS / Cashier System (Cash/Card/Split Payments & Daily Reports),Thermal Printer & Kitchen Station Routing Integration,Robust Data Architecture with PostgreSQL & Supabase,High-Performance Edge Deployment via Cloudflare"
+                data-desc-tr="Arkadaşım ile birlikte geliştirdiğimiz TartCafe; müşterilerin QR kod üzerinden menüye erişebildiği, işletme menüsünün yönetim panelinden anlık düzenlenebildiği ve restoran operasyonlarını uçtan uca dijitalleştirmeyi hedefleyen kapsamlı bir yazılım projesidir. QR menüden yönetim paneline, garson sipariş ekranından POS/kasa sistemine ve termal yazıcı entegrasyonuna kadar tüm restoran operasyonlarını bir araya getiren bütünleşik bir yazılım mimarisine sahiptir."
+                data-desc-en="Developed in collaboration with my friend, TartCafe is a comprehensive restaurant management software that digitizes restaurant operations. It integrates dynamic QR menu access for customers, real-time admin menu management, a waiter ordering panel, POS/checkout system, and thermal printer integration into a unified software architecture."
+                data-features-tr="Mobil Uyumlu Dinamik QR Menü (tartcafe.tr),Kapsamlı Yönetim ve Ürün/Kategori Paneli,Garson Paneli ve Masa/Sipariş Yönetimi,POS / Kasa Sistemi (Nakit/Kart/Parçalı Tahsilat ve Gün Sonu Raporlama),Termal Yazıcı ve İstasyon Yönlendirme Entegrasyonu,PostgreSQL &amp; Supabase ile Güçlü Veri Yönetimi,Cloudflare Üzerinde Yüksek Performanslı Dağıtım"
+                data-features-en="Mobile-Friendly Dynamic QR Menu (tartcafe.tr),Comprehensive Admin Product &amp; Category Panel,Waiter Table &amp; Live Order Management System,POS / Cashier System (Cash/Card/Split Payments &amp; Daily Reports),Thermal Printer &amp; Kitchen Station Routing Integration,Robust Data Architecture with PostgreSQL &amp; Supabase,High-Performance Edge Deployment via Cloudflare"
                 data-tech="JavaScript (ES6+),Node.js,Express.js,HTML5,CSS3,PostgreSQL,Supabase,Cloudflare"
                 data-live-url="https://tartcafe.tr"
                 data-images="assets/tart5.png,assets/tart2.png,assets/tart3.jpg,assets/tart4.png,assets/tart.png">
@@ -566,24 +499,21 @@
             </div>
           </div>
           <div class="project-info">
-            <div class="project-tags">
+            <div class="project-card-top">
               <span class="tag tag-web">Web</span>
             </div>
             <h3 class="project-title" data-tr="TartCafe | Restoran Yönetimi" data-en="TartCafe | Restaurant Management">
-              TartCafe | Restoran Yönetim Sistemi</h3>
+              TartCafe | Restoran Yönetimi</h3>
             <p class="project-desc"
-              data-tr="Arkadaşım ile birlikte geliştirdiğimiz TartCafe; QR menüden yönetim paneline, garson sipariş ekranından POS/kasa sistemine ve termal yazıcı entegrasyonuna kadar tüm restoran operasyonlarını dijitalleştiren kapsamlı bir yazılım projesidir."
-              data-en="Developed with my friend, TartCafe is an end-to-end restaurant management platform integrating a QR menu, admin dashboard, waiter ordering, and POS/cashier workflow.">
-              Arkadaşım ile birlikte geliştirdiğimiz TartCafe; QR menüden yönetim paneline, garson sipariş ekranından
-              POS/kasa sistemine ve termal yazıcı entegrasyonuna kadar tüm restoran operasyonlarını dijitalleştiren
-              kapsamlı bir yazılım projesidir.
+              data-tr="QR menüden yönetim paneline, garson sipariş ekranından POS/kasa sistemine ve termal yazıcı entegrasyonuna kadar tüm restoran operasyonlarını dijitalleştiren yazılım projesi."
+              data-en="An end-to-end restaurant management platform integrating a QR menu, admin dashboard, waiter ordering, and POS/cashier workflow.">
+              QR menüden yönetim paneline, garson sipariş ekranından POS/kasa sistemine ve termal yazıcı entegrasyonuna kadar tüm restoran operasyonlarını dijitalleştiren yazılım projesi.
             </p>
             <div class="project-tech">
               <span>Node.js</span>
               <span>Express.js</span>
               <span>PostgreSQL</span>
               <span>Supabase</span>
-              <span>JavaScript</span>
             </div>
           </div>
         </div>
@@ -596,8 +526,8 @@
               <a href="#" class="proj-link open-modal-btn" id="projLinkVisionBoard"
                 data-title-tr="Vision Board — 2027 Hayaller &amp; Zaman Kapsülü"
                 data-title-en="Vision Board — 2027 Dreams &amp; Time Capsule"
-                data-desc-tr="Yeni yıl hedeflerini sadece bir yapılacaklar listesinde tutmak yerine fotoğraflarla, notlarla ve dileklerle somutlaştırdığın görsel panolara vision board deniyor. Bu geleneği dijital bir zaman kapsülüne dönüştürdüğüm Vision Board — 2027 Hayaller &amp; Zaman Kapsülü web uygulamasını fikir aşamasından tasarım, geliştirme ve yayına alma sürecine kadar uçtan uca hayata geçirdim. Yalnızca tasarıma değil, kullanıcı deneyimine, arayüz bütünlüğüne ve işlevselliğe odaklanan web tabanlı bir kişisel proje."
-                data-desc-en="Instead of keeping New Year goals in a simple to-do list, a vision board brings them to life with photos, notes, and wishes. I transformed this tradition into a digital time capsule by designing, developing, and deploying Vision Board — 2027 Dreams &amp; Time Capsule end-to-end as a web-based application focused on user experience, visual cohesion, and interactive functionality."
+                data-desc-tr="Yeni yıl hedeflerini sadece bir yapılacaklar listesinde tutmak yerine fotoğraflarla, notlarla ve dileklerle somutlaştırdığın görsel panolara vision board deniyor. Bu geleneği dijital bir zaman kapsülüne dönüştürdüğüm Vision Board — 2027 Hayaller &amp; Zaman Kapsülü web uygulamasını fikir aşamasından tasarım, geliştirme ve yayına alma sürecine kadar uçtan uca hayata geçirdim."
+                data-desc-en="Instead of keeping New Year goals in a simple to-do list, a vision board brings them to life with photos, notes, and wishes. I transformed this tradition into a digital time capsule by designing, developing, and deploying Vision Board — 2027 Dreams &amp; Time Capsule end-to-end."
                 data-features-tr="Kişisel Vision Board: Hayallerini ve hedeflerini yansıtan görsellerle sana özel pano oluşturma,Özgür Tasarım Deneyimi: Farklı görseller, çıkartmalar ve çerçeve stilleriyle kendi estetiğini aktarma,Kişiselleştirme: Kendi tarzına ve hedeflerine uygun 2027 manifestosu ve dilek listesi,Zaman Kapsülü &amp; Geri Sayım: Panonu 31 Aralık 2027 gecesine kadar mühürleme,Web Tabanlı Deneyim: Herhangi bir ek uygulama indirmeden doğrudan web üzerinden kullanım"
                 data-features-en="Personal Vision Board: Build your own board with visuals reflecting your dreams and goals,Freeform Design Experience: Combine photos, stickers, and frame styles on an interactive canvas,Personalization: Customize your 2027 manifesto and wish list to match your style,Time Capsule &amp; Countdown: Lock your board until December 31st, 2027,Web-Based Experience: Use directly in the browser without downloading any extra app"
                 data-tech="HTML5,CSS3,JavaScript,UI/UX Design,Product Design"
@@ -613,43 +543,37 @@
             </div>
           </div>
           <div class="project-info">
-            <div class="project-tags">
+            <div class="project-card-top">
               <span class="tag tag-web">Web</span>
             </div>
             <h3 class="project-title" data-tr="Vision Board | 2027 Zaman Kapsülü" data-en="Vision Board | 2027 Time Capsule">
-              Vision Board | 2027 Hayaller &amp; Zaman Kapsülü</h3>
+              Vision Board | 2027 Zaman Kapsülü</h3>
             <p class="project-desc"
-              data-tr="Fotoğraflar, çıkartmalar, notlar ve dileklerle kişisel vizyon panonu oluşturup 31 Aralık 2027 gecesine kadar mühürleyebileceğin web tabanlı dijital zaman kapsülü uygulaması."
-              data-en="A web-based digital time capsule app where you can design your personal vision board with photos, stickers, notes, and wishes, and lock it until December 31st, 2027.">
-              Fotoğraflar, çıkartmalar, notlar ve dileklerle kişisel vizyon panonu oluşturup 31 Aralık 2027 gecesine kadar
-              mühürleyebileceğin web tabanlı dijital zaman kapsülü uygulaması.
+              data-tr="Fotoğraflar, çıkartmalar, notlar ve dileklerle kişisel vizyon panonu oluşturup 31 Aralık 2027 gecesine kadar mühürleyebileceğin web tabanlı dijital zaman kapsülü."
+              data-en="A web-based digital time capsule where you design your personal vision board with photos, stickers, notes, and wishes, and lock it until Dec 31, 2027.">
+              Fotoğraflar, çıkartmalar, notlar ve dileklerle kişisel vizyon panonu oluşturup 31 Aralık 2027 gecesine kadar mühürleyebileceğin web tabanlı dijital zaman kapsülü.
             </p>
             <div class="project-tech">
               <span>HTML5</span>
               <span>CSS3</span>
               <span>JavaScript</span>
               <span>UI/UX</span>
-              <span>Product Design</span>
             </div>
           </div>
         </div>
 
-
-
-        <!-- Web Project 2 -->
+        <!-- Web Project 2 - Business Hub -->
         <div class="project-card" data-category="web">
           <div class="project-img-wrap">
-            <div class="project-img-placeholder" style="background: linear-gradient(135deg,#4facfe,#00f2fe)">
-              <img src="assets/business.png" alt="Business Hub Web Projesi" class="project-img" />
-            </div>
+            <img src="assets/business.png" alt="Business Hub Web Projesi" class="project-img" />
             <div class="project-overlay">
               <a href="#" class="proj-link open-modal-btn" id="projLinkWeb2"
                 data-title-tr="Business Hub E-Ticaret Projesi" data-title-en="Business Hub E-Commerce Project"
                 data-desc-tr="Bir e-ticaret platformunun tüm dinamik süreçlerini (ürün listeleme, sepet etkileşimleri ve kullanıcı yönetimi) deneyimlemek için sıfırdan inşa ettiğim portfolyo projem. Gerçek bir web uygulamasının state (durum) yönetimini ve veritabanı entegrasyonunu uçtan uca tecrübe etmek adına backend ve frontend mimarisini bir arada harmanladığım bir çalışmadır."
-                data-desc-en="This is a portfolio project I built from scratch to experience the full range of dynamic processes involved in an e-commerce platform, such as product listing, shopping cart interactions, and user management. It is a project where I integrated backend and frontend architectures to gain end-to-end experience in state management and database integration for a real-world web application."
+                data-desc-en="A portfolio project built from scratch to experience the dynamic processes of an e-commerce platform, including product listing, shopping cart interactions, and user management with end-to-end state and database integration."
                 data-features-tr="Dinamik Sepet ve Sipariş Süreçleri,Ürün Arama ve Kategori Filtreleme,Veritabanı Entegrasyonu,Modern State (Durum) Yönetimi"
-                data-features-en="Dynamic Cart & Checkout Flow,Product Search & Category Filters,Database Integration,Modern State Management"
-                data-tech="React,Node.js,SQL"
+                data-features-en="Dynamic Cart &amp; Checkout Flow,Product Search &amp; Category Filters,Database Integration,Modern State Management"
+                data-tech="HTML5,CSS3,JavaScript,Supabase"
                 data-images="assets/business.png,assets/business2.png,assets/businessadmin1.png">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                   <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
@@ -661,40 +585,37 @@
             </div>
           </div>
           <div class="project-info">
-            <div class="project-tags">
+            <div class="project-card-top">
               <span class="tag tag-web">Web</span>
             </div>
-            <h3 class="project-title" data-tr="Business Hub" data-en="Business Hub">Business Hub Web Projesi</h3>
+            <h3 class="project-title" data-tr="Business Hub" data-en="Business Hub">Business Hub</h3>
             <p class="project-desc"
-              data-tr="Bir e-ticaret platformunun tüm dinamik süreçlerini (ürün listeleme, sepet etkileşimleri ve kullanıcı yönetimi) deneyimlemek için sıfırdan inşa ettiğim portfolyo projem. Gerçek bir web uygulamasının state (durum) yönetimini ve veritabanı entegrasyonunu uçtan uca tecrübe etmek adına backend ve frontend mimarisini bir arada harmanladığım bir çalışmadır."
-              data-en="This is a portfolio project I built from scratch to experience the full range of dynamic processes involved in an e-commerce platform, such as product listing, shopping cart interactions, and user management. It is a project where I integrated backend and frontend architectures to gain end-to-end experience in state management and database integration for a real-world web application.">
-              Bir e-ticaret platformunun tüm dinamik süreçlerini (ürün listeleme, sepet etkileşimleri ve kullanıcı
-              yönetimi) deneyimlemek için sıfırdan inşa ettiğim portfolyo projem. Gerçek bir web uygulamasının state
-              (durum) yönetimini ve veritabanı entegrasyonunu uçtan uca tecrübe etmek adına backend ve frontend
-              mimarisini bir arada harmanladığım bir çalışmadır.
+              data-tr="Ürün listeleme, dinamik sepet etkileşimleri, admin paneli ve veritabanı entegrasyonu içeren uçtan uca e-ticaret web uygulaması."
+              data-en="An end-to-end e-commerce web application featuring product listing, dynamic cart interactions, admin dashboard, and database integration.">
+              Ürün listeleme, dinamik sepet etkileşimleri, admin paneli ve veritabanı entegrasyonu içeren uçtan uca e-ticaret web uygulaması.
             </p>
             <div class="project-tech">
-              <span>HTML</span>
-              <span>CSS</span>
+              <span>HTML5</span>
+              <span>CSS3</span>
               <span>JavaScript</span>
               <span>Supabase</span>
             </div>
           </div>
         </div>
 
-        <!-- Game Project -->
+        <!-- Game Project - Space Survivor -->
         <div class="project-card" data-category="game">
           <div class="project-img-wrap">
             <img src="assets/spacesurvivor_preview.jpg" alt="Space Survivor" class="project-img" />
             <div class="project-overlay">
               <a href="#" class="proj-link open-modal-btn" id="projLinkGame"
                 data-title-tr="Space Survivor — 2D Oyun Projesi" data-title-en="Space Survivor — 2D Game Project"
-                data-desc-tr="Java ve LibGDX ile geliştirdiğim, oyun programlama mantığını kavradığım ilk 2D oyun projem: Space Survivor. Sonsuz uzay temalı bu hayatta kalma oyununda; optimize edilmiş bir oyun döngüsü (game loop), çarpışma algılama mantığı, anlık skor takibi ve high score sistemi yer alıyor. Sıfırdan bir oyun motoru mimarisiyle çalışarak asset yönetimini ve oyun içi durum (state) kontrollerini deneyimlediğim vizyoner bir çalışma oldu."
-                data-desc-en="A 2D survival game built using Java and LibGDX framework to master game loop concepts, collision detection mechanisms, real-time score tracking, and persistent high scores. Working close to bare-metal game engine architectures provided deep knowledge of asset loading and game state management."
+                data-desc-tr="Java ve LibGDX ile geliştirdiğim, oyun programlama mantığını kavradığım ilk 2D oyun projem: Space Survivor. Sonsuz uzay temalı bu hayatta kalma oyununda; optimize edilmiş bir oyun döngüsü (game loop), çarpışma algılama mantığı, anlık skor takibi ve high score sistemi yer alıyor."
+                data-desc-en="A 2D survival game built using Java and LibGDX framework to master game loop concepts, collision detection mechanisms, real-time score tracking, and persistent high scores."
                 data-images="assets/spacesurvivor_preview.jpg,assets/spacesurvivor_gameover.jpg"
                 data-features-tr="Sonsuz Uzay Temalı Hayatta Kalma Döngüsü,Gelişmiş Çarpışma Algılama (Collision Detection),High Score Kayıt ve Yükleme Sistemi,LibGDX Asset Yöneticisi Entegrasyonu"
                 data-features-en="Infinite Space Survival Loop,Collision Detection System,High Score Serialization,LibGDX Asset Manager Integration"
-                data-tech="Java,LibGDX">
+                data-tech="Java,LibGDX,Android">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                   <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
                   <polyline points="15 3 21 3 21 9" />
@@ -705,13 +626,15 @@
             </div>
           </div>
           <div class="project-info">
-            <div class="project-tags">
-              <span class="tag tag-game">Oyun</span>
+            <div class="project-card-top">
+              <span class="tag tag-game" data-tr="Oyun" data-en="Game">Oyun</span>
             </div>
-            <h3 class="project-title" data-tr="Space Survivor" data-en="Space Survivor">Oyun Projesi</h3>
+            <h3 class="project-title" data-tr="Space Survivor" data-en="Space Survivor">Space Survivor</h3>
             <p class="project-desc"
-              data-tr="Java ve LibGDX ile geliştirdiğim, oyun programlama mantığını kavradığım ilk 2D oyun projem: Space Survivor. Sonsuz uzay temalı bu hayatta kalma oyununda; optimize edilmiş bir oyun döngüsü (game loop), çarpışma algılama mantığı, anlık skor takibi ve high score sistemi yer alıyor. Sıfırdan bir oyun motoru mimarisiyle çalışarak asset yönetimini ve oyun içi durum (state) kontrollerini deneyimlediğim vizyoner bir çalışma oldu."
-              data-en="Space Survivor is the first 2D game project I developed using Java and LibGDX, serving as my introduction to game programming logic. This infinite space-themed survival game features an optimized game loop, collision detection logic, real-time score tracking, and a high-score system. It was a visionary project that allowed me to gain hands-on experience with asset management and in-game state control by building the game engine architecture from scratch.">
+              data-tr="Java ve LibGDX ile geliştirilen; oyun döngüsü, çarpışma algılama ve high-score sistemine sahip 2D sonsuz uzay hayatta kalma oyunu."
+              data-en="A 2D infinite space survival game built with Java and LibGDX featuring a custom game loop, collision detection, and high-score tracking.">
+              Java ve LibGDX ile geliştirilen; oyun döngüsü, çarpışma algılama ve high-score sistemine sahip 2D sonsuz uzay hayatta kalma oyunu.
+            </p>
             <div class="project-tech">
               <span>Java</span>
               <span>LibGDX</span>
@@ -720,53 +643,38 @@
           </div>
         </div>
 
-        <!-- Game Project -->
+        <!-- Game Project - Fruit Ninja Clone -->
         <div class="project-card" data-category="game">
           <div class="project-img-wrap">
             <img src="assets/anaekran.jpeg" alt="Fruit Ninja Klon" class="project-img" />
-
             <div class="project-overlay">
               <a href="#" class="proj-link open-modal-btn" id="projLinkFruitNinja"
                 data-title-tr="Fruit Ninja Klon — 2D Oyun Projesi" data-title-en="Fruit Ninja Clone — 2D Game Project"
-                data-desc-tr="Android geliştirme becerilerimi geliştirmek amacıyla Java ve LibGDX kullanarak geliştirdiğim 2D mobil oyun projesi. Projede meyvelerin oluşturulması ve düşmesi, dokunmatik ekran etkileşimi, meyve kesme mekaniği ve kesme efektleri gibi temel oyun mekaniklerini uyguladım. Bu proje sayesinde oyun döngüsü, nesne hareketleri, kullanıcı girdileri, collision mantığı ve görsel efektler konusunda pratik deneyim kazandım."
-                data-desc-en="A 2D mobile game developed using Java and LibGDX as part of my Android development learning journey. The project implements core game mechanics such as fruit spawning and falling, touch interaction, fruit slicing, and slicing effects. Through this project, I gained hands-on experience with game loops, object movement, user input, collision logic, and visual effects."
+                data-desc-tr="Android geliştirme becerilerimi geliştirmek amacıyla Java ve LibGDX kullanarak geliştirdiğim 2D mobil oyun projesi. Meyvelerin oluşturulması ve düşmesi, dokunmatik ekran etkileşimi, meyve kesme mekaniği ve kesme efektleri gibi temel oyun mekaniklerini uyguladım."
+                data-desc-en="A 2D mobile game developed using Java and LibGDX implementing fruit spawning, touch interaction, fruit slicing mechanics, and visual slicing effects."
                 data-images="assets/anaekran.jpeg,assets/15saniye.mp4,assets/bitiş2.jpeg"
                 data-features-tr="Meyve Oluşturma ve Düşme Mekaniği,Dokunmatik Ekran Etkileşimi,Meyve Kesme Mekaniği,Kesme Efektleri,Collision ve Oyun Mantığı,Android İçin Oyun Geliştirme"
                 data-features-en="Fruit Spawning and Falling Mechanics,Touch-Based Interaction,Fruit Slicing Mechanics,Slicing Effects,Collision and Game Logic,Android Game Development"
                 data-tech="Java,LibGDX,Android">
-
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                   <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
                   <polyline points="15 3 21 3 21 9" />
                   <line x1="10" y1="14" x2="21" y2="3" />
                 </svg>
-
-                <span data-tr="Detayları İncele" data-en="Inspect Details">
-                  Detayları İncele
-                </span>
+                <span data-tr="Detayları İncele" data-en="Inspect Details">Detayları İncele</span>
               </a>
             </div>
           </div>
-
           <div class="project-info">
-            <div class="project-tags">
-              <span class="tag tag-game">Oyun</span>
+            <div class="project-card-top">
+              <span class="tag tag-game" data-tr="Oyun" data-en="Game">Oyun</span>
             </div>
-
-            <h3 class="project-title" data-tr="Fruit Ninja Klon" data-en="Fruit Ninja Clone">
-              Fruit Ninja Klon
-            </h3>
-
+            <h3 class="project-title" data-tr="Fruit Ninja Klon" data-en="Fruit Ninja Clone">Fruit Ninja Klon</h3>
             <p class="project-desc"
-              data-tr="Android geliştirme becerilerimi geliştirmek amacıyla Java ve LibGDX kullanarak geliştirdiğim 2D mobil oyun projesi. Meyvelerin oluşturulması ve düşmesi, dokunmatik ekran etkileşimi, meyve kesme mekaniği ve kesme efektleri gibi oyun mekaniklerini uygulayarak oyun geliştirme konusunda pratik deneyim kazandım."
-              data-en="A 2D mobile game developed using Java and LibGDX to improve my Android development skills. By implementing mechanics such as fruit spawning and falling, touch interaction, fruit slicing, and slicing effects, I gained practical experience in game development.">
-
-              Android geliştirme becerilerimi geliştirmek amacıyla Java ve LibGDX kullanarak geliştirdiğim 2D mobil oyun
-              projesi. Meyvelerin oluşturulması ve düşmesi, dokunmatik ekran etkileşimi, meyve kesme mekaniği ve kesme
-              efektleri gibi oyun mekaniklerini uygulayarak oyun geliştirme konusunda pratik deneyim kazandım.
-
+              data-tr="Java ve LibGDX ile Android için geliştirilen; dokunmatik meyve kesme mekaniği, fizik hareketleri ve görsel efektler içeren 2D mobil oyun."
+              data-en="A 2D mobile game built for Android using Java and LibGDX with touch-based fruit slicing mechanics and visual effects.">
+              Java ve LibGDX ile Android için geliştirilen; dokunmatik meyve kesme mekaniği, fizik hareketleri ve görsel efektler içeren 2D mobil oyun.
             </p>
-
             <div class="project-tech">
               <span>Java</span>
               <span>LibGDX</span>
@@ -779,69 +687,169 @@
     </div>
   </section>
 
-
-
-  <!-- ========== CONTACT ========== -->
-  <section class="section section-alt" id="contact">
+  <!-- ========== 05 / CERTIFICATES ========== -->
+  <section class="section" id="certificates">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag" data-tr="Ulaşın" data-en="Reach Out">Ulaşın</span>
-        <h2 class="section-title" data-tr="İletişim" data-en="Contact">İleti<span class="gradient-text">şim</span></h2>
+        <div class="section-watermark" aria-hidden="true">CERTIFICATES</div>
+        <span class="section-badge" data-tr="05 / SERTİFİKALAR" data-en="05 / CERTIFICATES">05 / SERTİFİKALAR</span>
+        <h2 class="section-title" data-tr="Sertifikalar" data-en="Certificates">Sertifikalar</h2>
       </div>
-      <div class="contact-wrapper">
-        <div class="contact-info">
-          <p class="contact-intro"
-            data-tr="Benimle iletişime geçmek mi istiyorsunuz? Aşağıdaki formu doldurabilir ya da sosyal medya üzerinden ulaşabilirsiniz."
-            data-en="Want to get in touch? Fill out the form below or reach me through social media.">
-            Benimle iletişime geçmek mi istiyorsunuz? Aşağıdaki formu doldurabilir ya da sosyal medya üzerinden
-            ulaşabilirsiniz.
-          </p>
-          <div class="social-links">
-            <a href="https://www.linkedin.com/in/irmakertas/" target="_blank" rel="noopener noreferrer"
-              class="social-btn" id="socialLinkedIn" aria-label="LinkedIn">
-              <svg viewBox="0 0 24 24" fill="currentColor">
-                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z" />
-                <circle cx="4" cy="4" r="2" />
-              </svg>
-              LinkedIn
-            </a>
-            <a href="https://github.com/iirmakertas" target="_blank" rel="noopener noreferrer" class="social-btn"
-              id="socialGithub" aria-label="GitHub">
-              <svg viewBox="0 0 24 24" fill="currentColor">
-                <path
-                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
-              </svg>
-              GitHub
-            </a>
-            <a href="mailto:irmakertas242@gmail.com" class="social-btn" id="socialEmail" aria-label="Email">
+
+      <div class="certs-grid">
+        <div class="cert-card">
+          <div class="cert-top">
+            <span class="cert-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
-                <polyline points="22,6 12,13 2,6" />
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
               </svg>
-              <span data-tr="E-posta" data-en="Email">E-posta</span>
-            </a>
+            </span>
+            <span class="cert-badge">UDEMY · AĞU 2025</span>
+          </div>
+          <div>
+            <h3 class="cert-title" data-tr="A1-A2 Temel Seviye İngilizce Kursu" data-en="A1-A2 Elementary English Course">A1-A2 Temel Seviye İngilizce Kursu</h3>
+            <p class="cert-sub" data-tr="Udemy · İngilizce" data-en="Udemy · English">Udemy · İngilizce</p>
           </div>
         </div>
+
+        <div class="cert-card">
+          <div class="cert-top">
+            <span class="cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="8" r="6" />
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" />
+              </svg>
+            </span>
+            <span class="cert-badge">AKBANK · EKİ 2026</span>
+          </div>
+          <div>
+            <h3 class="cert-title" data-tr="Akbank Case Maratonu" data-en="Akbank Case Marathon">Akbank Case Maratonu</h3>
+            <p class="cert-sub" data-tr="Akbank Gençlik Akademisi" data-en="Akbank Youth Academy">Akbank Gençlik Akademisi</p>
+          </div>
+        </div>
+
+        <div class="cert-card">
+          <div class="cert-top">
+            <span class="cert-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="16 18 22 12 16 6" />
+                <polyline points="8 6 2 12 8 18" />
+              </svg>
+            </span>
+            <span class="cert-badge">AKDENİZ BT · ARA 2024</span>
+          </div>
+          <div>
+            <h3 class="cert-title" data-tr="Algoritma 101 Eğitimi" data-en="Algorithms 101 Training">Algoritma 101 Eğitimi</h3>
+            <p class="cert-sub" data-tr="Akdeniz Üni. Bilgisayar Topluluğu · Algoritmalar" data-en="Akdeniz Univ. Computer Society · Algorithms">Akdeniz Üni. Bilgisayar Topluluğu · Algoritmalar</p>
+          </div>
+        </div>
+
+        <div class="project-summary-card">
+          <div class="summary-top">
+            <span data-tr="ÖZET" data-en="SUMMARY">ÖZET</span>
+          </div>
+          <div class="summary-main">
+            <div class="summary-circle">3</div>
+            <div>
+              <div class="summary-label" data-tr="Sertifika &amp; Eğitim" data-en="Certificates &amp; Training">Sertifika &amp; Eğitim</div>
+              <div class="summary-sub" data-tr="Algoritmalar, Case Maratonu &amp; Dil" data-en="Algorithms, Case Marathon &amp; Language">Algoritmalar, Case Maratonu &amp; Dil</div>
+            </div>
+          </div>
+          <div class="summary-footer" data-tr="2024 — 2026 · Sürekli Gelişim" data-en="2024 — 2026 · Continuous Growth">2024 — 2026 · Sürekli Gelişim</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 06 / CONTACT ========== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-watermark" aria-hidden="true">CONTACT</div>
+        <span class="section-badge" data-tr="06 / İLETİŞİM" data-en="06 / CONTACT">06 / İLETİŞİM</span>
+        <h2 class="section-title" data-tr="İletişime Geç" data-en="Get In Touch">İletişime <span class="accent-word">Geç</span></h2>
+        <p class="section-subtitle"
+          data-tr="Projeler, iş birlikleri veya sorularınız için formu doldurabilir ya da aşağıdaki kanallardan ulaşabilirsiniz."
+          data-en="For projects, collaborations, or inquiries, fill out the form or reach out through the channels below.">
+          Projeler, iş birlikleri veya sorularınız için formu doldurabilir ya da aşağıdaki kanallardan ulaşabilirsiniz.
+        </p>
+      </div>
+
+      <div class="contact-wrapper">
+        <div class="social-links">
+          <a href="https://www.linkedin.com/in/irmakertas/" target="_blank" rel="noopener noreferrer"
+            class="social-btn" id="socialLinkedIn" aria-label="LinkedIn">
+            <div class="social-btn-left">
+              <span class="social-icon-circle">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+              </span>
+              <div class="social-meta">
+                <span class="social-title">LinkedIn</span>
+                <span class="social-handle">/in/irmakertas</span>
+              </div>
+            </div>
+            <span class="social-arrow">↗</span>
+          </a>
+
+          <a href="https://github.com/iirmakertas" target="_blank" rel="noopener noreferrer" class="social-btn"
+            id="socialGithub" aria-label="GitHub">
+            <div class="social-btn-left">
+              <span class="social-icon-circle">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                </svg>
+              </span>
+              <div class="social-meta">
+                <span class="social-title">GitHub</span>
+                <span class="social-handle">@iirmakertas</span>
+              </div>
+            </div>
+            <span class="social-arrow">↗</span>
+          </a>
+
+          <a href="mailto:irmakertas242@gmail.com" class="social-btn" id="socialEmail" aria-label="Email">
+            <div class="social-btn-left">
+              <span class="social-icon-circle">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+              </span>
+              <div class="social-meta">
+                <span class="social-title" data-tr="E-posta" data-en="Email">E-posta</span>
+                <span class="social-handle">irmakertas242@gmail.com</span>
+              </div>
+            </div>
+            <span class="social-arrow">📋</span>
+          </a>
+        </div>
+
         <form class="contact-form" id="contactForm" novalidate>
+          <h3 class="contact-form-title" data-tr="Doğrudan Mesaj Gönder" data-en="Send a Direct Message">Doğrudan Mesaj Gönder</h3>
           <div class="form-row">
             <div class="form-group">
-              <label for="formName" data-tr="Adınız" data-en="Your Name">Adınız</label>
-              <input type="text" id="formName" name="name" placeholder="Irmak Ertaş" required />
+              <label for="formName" data-tr="AD SOYAD" data-en="YOUR NAME">AD SOYAD</label>
+              <input type="text" id="formName" name="name" placeholder="Adınız ve soyadınız" required />
             </div>
             <div class="form-group">
-              <label for="formEmail" data-tr="E-posta" data-en="Email">E-posta</label>
-              <input type="email" id="formEmail" name="email" placeholder="ornek@email.com" required />
+              <label for="formEmail" data-tr="E-POSTA ADRESİNİZ" data-en="YOUR EMAIL">E-POSTA ADRESİNİZ</label>
+              <input type="email" id="formEmail" name="email" placeholder="ornek@domain.com" required />
             </div>
           </div>
           <div class="form-group">
-            <label for="formSubject" data-tr="Konu" data-en="Subject">Konu</label>
-            <input type="text" id="formSubject" name="subject" placeholder="Merhaba..." required />
+            <label for="formSubject" data-tr="KONU" data-en="SUBJECT">KONU</label>
+            <input type="text" id="formSubject" name="subject" placeholder="Proje / İş Birliği / Soru" required />
           </div>
           <div class="form-group">
-            <label for="formMessage" data-tr="Mesajınız" data-en="Message">Mesajınız</label>
-            <textarea id="formMessage" name="message" rows="5" placeholder="..." required></textarea>
+            <label for="formMessage" data-tr="MESAJINIZ" data-en="MESSAGE">MESAJINIZ</label>
+            <textarea id="formMessage" name="message" rows="5" placeholder="Mesajınızı buraya yazın..." required></textarea>
           </div>
-          <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+          <button type="submit" class="btn btn-white btn-full" id="submitBtn">
             <span data-tr="Mesaj Gönder" data-en="Send Message">Mesaj Gönder</span>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
               <line x1="22" y1="2" x2="11" y2="13" />
@@ -859,7 +867,7 @@
       <div class="footer-content">
         <p class="footer-copy" data-tr="© 2026 Irmak Ertaş. Tüm hakları saklıdır."
           data-en="© 2026 Irmak Ertaş. All rights reserved.">© 2026 Irmak Ertaş. Tüm hakları saklıdır.</p>
-        <p class="footer-made" data-tr="❤️ ile yapıldı" data-en="Made with ❤️">❤️ ile yapıldı</p>
+        <p class="footer-made" data-tr="Antalya, Türkiye" data-en="Antalya, Turkey">Antalya, Türkiye</p>
       </div>
     </div>
   </footer>
@@ -877,9 +885,7 @@
             <span class="browser-dot green"></span>
           </div>
           <div class="modal-slider-container">
-            <div class="modal-slider" id="modalSlider">
-              <!-- Images will be inserted here dynamically -->
-            </div>
+            <div class="modal-slider" id="modalSlider"></div>
             <div class="slider-arrows" id="sliderArrows">
               <button class="slider-arrow prev" id="sliderPrev">&lsaquo;</button>
               <button class="slider-arrow next" id="sliderNext">&rsaquo;</button>
@@ -888,19 +894,14 @@
         </div>
         <div class="modal-details">
           <h3 class="modal-title" id="modalTitle">Project Title</h3>
-          <div class="modal-tech" id="modalTech">
-            <!-- Tech badges will be inserted here dynamically -->
-          </div>
+          <div class="modal-tech" id="modalTech"></div>
           <p class="modal-desc" id="modalDesc">Project description...</p>
           <div class="modal-features-section">
             <h4 data-tr="Anahtar Özellikler" data-en="Key Features">Anahtar Özellikler</h4>
-            <ul class="modal-features-list" id="modalFeatures">
-              <!-- Feature items will be inserted here dynamically -->
-            </ul>
+            <ul class="modal-features-list" id="modalFeatures"></ul>
           </div>
-          <div class="modal-actions" id="modalActions" style="margin-top: 1.5rem; display: none;">
-            <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" id="modalLiveBtn"
-              style="display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.65rem 1.25rem; font-size: 0.9rem; text-decoration: none; border-radius: 4px;">
+          <div class="modal-actions" id="modalActions" style="margin-top: 1.25rem; display: none;">
+            <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-white" id="modalLiveBtn">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
                 <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
                 <polyline points="15 3 21 3 21 9" />
@@ -914,7 +915,7 @@
     </div>
   </div>
 
-  <script src="script.js?v=12"></script>
+  <script src="script.js?v=14"></script>
 </body>
 
 </html>
